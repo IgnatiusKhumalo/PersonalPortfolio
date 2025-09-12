@@ -1,88 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Meta tags for responsive design -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Page Title -->
-    <title>Ignatius Mayibongwe Khumalo Portfolio</title>
-
-    <!-- Link to external CSS -->
+    <title>Ignatius Mayibongwe Khumalo - Portfolio</title>
+    <!-- Link to CSS -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Google Fonts (Modern professional font) -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Header Section -->
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header Section with mascot -->
     <header>
-        <nav>
-            <div class="logo">Ignatius Khumalo</div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-        <div class="hero">
-            <h1>Ignatius Mayibongwe Khumalo</h1>
-            <p>Aspiring Software Engineer | Second Year IT Student</p>
-        </div>
+        <img src="images/mascot.png" alt="Portfolio Mascot" class="mascot">
+        <h1>Ignatius Mayibongwe Khumalo</h1>
+        <p>Aspiring Software Engineer | Second Year Student</p>
     </header>
 
     <!-- About Section -->
     <section id="about">
         <h2>About Me</h2>
-        <p>
-            Hello! I am Ignatius, a passionate second-year BSc IT Software Engineering student. 
-            I love coding in Java, Python, and JavaScript, building web, mobile, and database projects. 
-            I’m eager to learn, experiment with new technologies, and create real-world applications.
-        </p>
+        <p>Hello! I’m Ignatius, a passionate software engineering student. I enjoy creating applications with HTML, CSS, JavaScript, React, Node.js, Python, Java, and Android development. I also have experience with database management, networking with Cisco Packet Tracer, and learning modern full-stack development. I love coding, problem solving, and building projects that make learning fun!</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div>Java Programming</div>
+            <div>Python Programming with Spyder</div>
+            <div>HTML, CSS, JavaScript</div>
+            <div>React.js & Node.js</div>
+            <div>Database Management (SQLite, SQL, etc.)</div>
+            <div>Android Development with Java</div>
+            <div>Cisco Packet Tracer</div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2>Education</h2>
+        <p>Currently studying at Eduvos Private Institution, 2nd Year BSc IT Software Engineering student.</p>
     </section>
 
     <!-- Projects Section -->
     <section id="projects">
         <h2>Projects</h2>
-        <div class="project-card">
-            <h3>Personal Portfolio</h3>
-            <p>A modern, responsive portfolio website showcasing my projects, skills, and contact info.</p>
-            <a href="https://github.com/IgnatiusKhumalo/PersonalPortfolio.git" target="_blank">View on GitHub</a>
+        <div class="projects-grid">
+            <!-- Example Project Card -->
+            <!-- Repeat similar structure for all 19 projects -->
+            <div class="project-card">
+                <img src="images/project1.png" alt="Personal Portfolio">
+                <h3>Personal Portfolio</h3>
+                <p>My personal portfolio website showcasing my projects, skills, and contact info.</p>
+                <p>Expected completion: Oct 2025</p>
+                <a href="https://github.com/IgnatiusKhumalo/PersonalPortfolio" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project2.png" alt="ToDo App">
+                <h3>To-Do App</h3>
+                <p>Web-based To-Do list application using JavaScript and HTML/CSS.</p>
+                <p>Expected completion: Nov 2025</p>
+                <a href="https://github.com/IgnatiusKhumalo/ToDoApp" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project3.png" alt="Weather App">
+                <h3>Weather App</h3>
+                <p>Weather application using free API to display live weather info.</p>
+                <p>Expected completion: Dec 2025</p>
+                <a href="https://github.com/IgnatiusKhumalo/WeatherApp" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project4.png" alt="Simple Calculator">
+                <h3>Simple Calculator</h3>
+                <p>Desktop calculator application developed in Java for basic calculations.</p>
+                <p>Expected completion: Jan 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/SimpleCalculator" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project5.png" alt="SQLite Database Project">
+                <h3>SQLite Database Project</h3>
+                <p>Python project for CRUD operations using SQLite database.</p>
+                <p>Expected completion: Feb 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/SQLiteDatabaseProject" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project6.png" alt="Chat App Text Only">
+                <h3>Chat App Text Only</h3>
+                <p>Python Flask chat application for text communication.</p>
+                <p>Expected completion: Mar 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/ChatAppTextOnly" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project7.png" alt="Basic Android App">
+                <h3>Basic Android App</h3>
+                <p>Android Notes/To-Do app using Java on Android Studio.</p>
+                <p>Expected completion: Apr 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/BasicAndroidApp" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project8.png" alt="Learn Node.js Basics">
+                <h3>Learn Node.js Basics</h3>
+                <p>Simple Node.js server project to practice backend fundamentals.</p>
+                <p>Expected completion: May 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/LearnNodejsBasics" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project9.png" alt="Portfolio Update">
+                <h3>Portfolio Update</h3>
+                <p>Update README, screenshots, and portfolio content.</p>
+                <p>Expected completion: Jun 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/PortfolioUpdate" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project10.png" alt="Mini E-commerce Website">
+                <h3>Mini E-commerce Website</h3>
+                <p>Web e-commerce site using Node.js/Flask for learning backend integration.</p>
+                <p>Expected completion: Jul 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/MiniEcommerceWebsite" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project11.png" alt="Blog CMS">
+                <h3>Blog CMS</h3>
+                <p>Python Flask/Django project for blog content management system.</p>
+                <p>Expected completion: Aug 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/BlogCMS" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project12.png" alt="Campus Navigator Android App">
+                <h3>Campus Navigator Android App</h3>
+                <p>Android app for campus navigation using GPS and maps.</p>
+                <p>Expected completion: Sep 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/CampusNavigatorAndroidApp" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project13.png" alt="AI Chatbot">
+                <h3>AI Chatbot</h3>
+                <p>Python AI chatbot using TensorFlow and HuggingFace for NLP.</p>
+                <p>Expected completion: Oct 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/AIChatbot" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project14.png" alt="Cloud App">
+                <h3>Cloud App</h3>
+                <p>Web/mobile cloud app using Firebase backend for storage & auth.</p>
+                <p>Expected completion: Nov 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/CloudApp" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project15.png" alt="Big Data Analytics">
+                <h3>Big Data Analytics</h3>
+                <p>Python pandas & matplotlib project for data visualization and analysis.</p>
+                <p>Expected completion: Dec 2026</p>
+                <a href="https://github.com/IgnatiusKhumalo/BigDataAnalytics" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project16.png" alt="Secure Login System">
+                <h3>Secure Login System</h3>
+                <p>Web app with authentication (JWT) using Flask/Node.js.</p>
+                <p>Expected completion: Jan 2027</p>
+                <a href="https://github.com/IgnatiusKhumalo/SecureLoginSystem" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project17.png" alt="Final Year Mobile + Web Project">
+                <h3>Final Year Mobile + Web Project</h3>
+                <p>Combined Android & web project integrating all learned technologies.</p>
+                <p>Expected completion: Feb 2027</p>
+                <a href="https://github.com/IgnatiusKhumalo/FinalYearMobileWebProject" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project18.png" alt="Portfolio Website Update">
+                <h3>Portfolio Website Update</h3>
+                <p>Update portfolio with latest screenshots and APKs.</p>
+                <p>Expected completion: Mar 2027</p>
+                <a href="https://github.com/IgnatiusKhumalo/PortfolioWebsiteUpdate" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="images/project19.png" alt="Advanced Database Projects">
+                <h3>Advanced Database Projects</h3>
+                <p>Advanced SQL and database management projects including Oracle & SQLite.</p>
+                <p>Expected completion: Apr–May 2027</p>
+                <a href="https://github.com/IgnatiusKhumalo/AdvancedDatabaseProjects" target="_blank">GitHub</a>
+            </div>
         </div>
-        <!-- Additional project cards can be added here -->
     </section>
 
     <!-- Contact Section -->
     <section id="contact">
         <h2>Contact Me</h2>
-        <form id="contact-form">
+        <form action="https://formspree.io/f/mrbadkgz" method="POST">
             <label for="name">Name:</label>
             <input type="text" id="name" name="name" required>
-
             <label for="email">Email:</label>
             <input type="email" id="email" name="email" required>
-
             <label for="message">Message:</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-
+            <textarea id="message" name="message" required></textarea>
             <button type="submit">Send Message</button>
         </form>
-        <div class="contact-info">
-            <p>Email: mayibongwekhumalo11@gmail.com</p>
-            <p>Phone: 0786283310</p>
-        </div>
+        <p>Email: <a href="mailto:mayibongwekhumalo11@gmail.com">mayibongwekhumalo11@gmail.com</a></p>
+        <p>Phone: <a href="tel:0786283310">0786283310</a></p>
     </section>
 
-    <!-- Link to external JS -->
+    <!-- Link to JS -->
     <script src="script.js"></script>
 </body>
 </html>
-
-<!--
-Explanation:
-- Header with navigation links and hero text introduces portfolio.
-- About section describes you and your skills.
-- Projects section has a card with project info and GitHub link.
-- Contact section includes a contact form and displays email & phone.
-- Google Fonts & external CSS/JS linked for styling and interactivity.
--->

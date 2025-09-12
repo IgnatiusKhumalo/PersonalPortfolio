@@ -1,33 +1,17 @@
-// Wait for the DOM to load
-document.addEventListener('DOMContentLoaded', function() {
-    // Select the contact form
-    const form = document.getElementById('contact-form');
-
-    // Add submit event listener
-    form.addEventListener('submit', function(e) {
-        e.preventDefault(); // Prevent default page reload on submit
-
-        // Get form values
-        const name = document.getElementById('name').value;
-        const email = document.getElementById('email').value;
-        const message = document.getElementById('message').value;
-
-        // For demo: log the values in console
-        console.log(`Name: ${name}, Email: ${email}, Message: ${message}`);
-
-        // Show an alert (simulate sending message)
-        alert('Thank you for contacting me! Your message has been received.');
-
-        // Clear the form
-        form.reset();
+// Smooth scroll for nav links
+const navLinks = document.querySelectorAll('nav a');
+navLinks.forEach(link => {
+    link.addEventListener('click', e => {
+        e.preventDefault();
+        const targetId = link.getAttribute('href').substring(1);
+        document.getElementById(targetId).scrollIntoView({behavior: "smooth"});
     });
 });
 
-/*
-Explanation:
-- This script handles the contact form submission.
-- Prevents default reload when submitting.
-- Gets user input values and logs them (for now, no backend).
-- Shows a confirmation alert.
-- Clears form inputs for next submission.
-*/
+// Optional: floating animations for project images
+const projectImgs = document.querySelectorAll('.project-card img');
+projectImgs.forEach(img => {
+    img.style.animation = "float 4s ease-in-out infinite";
+});
+
+// Add future JS functionality here if needed (animations, interactivity)
