@@ -1,14 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ignatius Khumalo - Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <!-- Meta tags for responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Page Title -->
+    <title>Ignatius Mayibongwe Khumalo Portfolio</title>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
-  <h1>Hello, this is my Portfolio!</h1>
-  <p>Welcome to my first web project 🚀</p>
-  <script src="script.js"></script>
+    <!-- Header Section -->
+    <header>
+        <nav>
+            <div class="logo">Ignatius Khumalo</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h1>Ignatius Mayibongwe Khumalo</h1>
+            <p>Aspiring Software Engineer | Second Year IT Student</p>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am Ignatius, a passionate second-year BSc IT Software Engineering student. 
+            I love coding in Java, Python, and JavaScript, building web, mobile, and database projects. 
+            I’m eager to learn, experiment with new technologies, and create real-world applications.
+        </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>A modern, responsive portfolio website showcasing my projects, skills, and contact info.</p>
+            <a href="https://github.com/IgnatiusKhumalo/PersonalPortfolio.git" target="_blank">View on GitHub</a>
+        </div>
+        <!-- Additional project cards can be added here -->
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="contact-info">
+            <p>Email: mayibongwekhumalo11@gmail.com</p>
+            <p>Phone: 0786283310</p>
+        </div>
+    </section>
+
+    <!-- Link to external JS -->
+    <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+Explanation:
+- Header with navigation links and hero text introduces portfolio.
+- About section describes you and your skills.
+- Projects section has a card with project info and GitHub link.
+- Contact section includes a contact form and displays email & phone.
+- Google Fonts & external CSS/JS linked for styling and interactivity.
+-->
